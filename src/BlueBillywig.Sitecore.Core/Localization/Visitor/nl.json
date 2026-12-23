@@ -1,0 +1,18 @@
+{
+  "consentMessage": "Deze video bekijken verzendt gegevens naar Blue Billywig, onze videoleverancier. Klikken op Laden geldt als toestemming voor alle Blue Billywig-video’s op deze pagina.",
+  "loadVideo": "Video laden",
+  "loadChannel": "Videokanaal laden",
+  "loadShorts": "Shorts-ervaring laden",
+  "labelVideoChannel": "Videokanaal",
+  "labelVideoPlayer": "Videospeler",
+  "labelShorts": "Shorts",
+  "labelTranscript": "Videotranscript",
+  "transcript": "Transcript",
+  "transcriptLang": "Transcript ({0})",
+  "subtitles": "Ondertitels",
+  "chapters": "Hoofdstukken",
+  "videoChapters": "Videohoofdstukken",
+  "playVideo": "Video afspelen",
+  "playTitle": "Afspelen: {0}",
+  "watchChannel": "Bekijk ons videokanaal"
+}

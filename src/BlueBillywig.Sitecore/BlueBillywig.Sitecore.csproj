@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>BlueBillywig.Sitecore</RootNamespace>
+    <AssemblyName>BlueBillywig.Sitecore</AssemblyName>
+    <!-- 10.0.0 is the oldest supported version. Build with another one to check it: dotnet build -p:SitecoreVersion=10.4.0 -->
+    <SitecoreVersion Condition="'$(SitecoreVersion)' == ''">10.0.0</SitecoreVersion>
+    <!-- Sitecore 10.5 needs .NET Framework 4.8.1 to compile against. What is built for 4.8 also runs there. -->
+    <TargetFramework>net48</TargetFramework>
+    <TargetFramework Condition="$(SitecoreVersion.StartsWith('10.5'))">net481</TargetFramework>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- Reference only: nothing of Sitecore or its dependencies is shipped. -->
+    <PackageReference Include="Sitecore.Kernel" Version="$(SitecoreVersion)" ExcludeAssets="runtime" PrivateAssets="all" />
+    <!-- Up to 10.4 this comes with Sitecore.Kernel. The 10.5 package uses it too, but does not list it. -->
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" ExcludeAssets="runtime" PrivateAssets="all" Condition="$(SitecoreVersion.StartsWith('10.5'))" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Web" />
+    <ProjectReference Include="../BlueBillywig.Sitecore.Core/BlueBillywig.Sitecore.Core.csproj" />
+  </ItemGroup>
+</Project>

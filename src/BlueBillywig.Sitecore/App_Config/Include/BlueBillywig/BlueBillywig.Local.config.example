@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<configuration xmlns:patch="http://www.sitecore.net/xmlconfig/">
+  <sitecore>
+    <settings>
+      <setting name="BlueBillywig.Publication"><patch:attribute name="value">your-publication</patch:attribute></setting>
+      <setting name="BlueBillywig.ApiId"><patch:attribute name="value">123</patch:attribute></setting>
+      <!-- $(env:NAME) reads an environment variable, which keeps the secret out of the file. -->
+      <setting name="BlueBillywig.ApiSecret"><patch:attribute name="value">$(env:BLUEBILLYWIG_API_SECRET)</patch:attribute></setting>
+    </settings>
+  </sitecore>
+</configuration>

@@ -1,0 +1,18 @@
+{
+  "consentMessage": "Watching this video will transmit data to Blue Billywig, our video provider. Clicking Load will grant consent for all Blue Billywig videos on this page.",
+  "loadVideo": "Load video",
+  "loadChannel": "Load video channel",
+  "loadShorts": "Load Shorts experience",
+  "labelVideoChannel": "Video channel",
+  "labelVideoPlayer": "Video player",
+  "labelShorts": "Shorts",
+  "labelTranscript": "Video transcript",
+  "transcript": "Transcript",
+  "transcriptLang": "Transcript ({0})",
+  "subtitles": "Subtitles",
+  "chapters": "Chapters",
+  "videoChapters": "Video chapters",
+  "playVideo": "Play video",
+  "playTitle": "Play: {0}",
+  "watchChannel": "Watch our video channel"
+}

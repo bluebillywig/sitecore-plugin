@@ -1,0 +1,23 @@
+---
+ID: "15d1e2cb-51a0-5144-b3d7-e06221659fb0"
+Parent: "a2bfd324-54c5-556d-88a2-3a82ba208e79"
+Template: "99f8905d-4a87-4eb8-9f8b-a9bebfb3add6"
+Path: /sitecore/layout/Renderings/Blue Billywig/Blue Billywig Video
+SharedFields:
+- ID: "06d5295c-ed2f-4a54-9bf2-26228d113318"
+  Hint: __Icon
+  Value: "Office/32x32/movie_clapper_open.png"
+- ID: "1a7c85e5-dc0b-490d-9187-bb1dbcb4c72f"
+  Hint: Datasource Template
+  Value: "/sitecore/templates/Blue Billywig/Blue Billywig Video"
+- ID: "51b435bc-f7b9-478a-9c51-52916af96ff5"
+  Hint: Path
+  Value: "/Views/BlueBillywig/Video.cshtml"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261223T130000Z"

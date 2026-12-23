@@ -1,0 +1,18 @@
+{
+  "consentMessage": "Tämän videon katsominen lähettää tietoja Blue Billywigille, videopalveluntarjoajallemme. Lataa-painikkeen napsauttaminen antaa suostumuksen kaikille sivun Blue Billywig -videoille.",
+  "loadVideo": "Lataa video",
+  "loadChannel": "Lataa videokanava",
+  "loadShorts": "Lataa Shorts-kokemus",
+  "labelVideoChannel": "Videokanava",
+  "labelVideoPlayer": "Videosoitin",
+  "labelShorts": "Shorts",
+  "labelTranscript": "Videon transkriptio",
+  "transcript": "Transkriptio",
+  "transcriptLang": "Transkriptio ({0})",
+  "subtitles": "Tekstitykset",
+  "chapters": "Luvut",
+  "videoChapters": "Videon luvut",
+  "playVideo": "Toista video",
+  "playTitle": "Toista: {0}",
+  "watchChannel": "Katso videokanavamme"
+}

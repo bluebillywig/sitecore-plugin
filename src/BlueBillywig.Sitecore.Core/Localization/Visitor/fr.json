@@ -1,0 +1,18 @@
+{
+  "consentMessage": "Regarder cette vidéo transmet des données à Blue Billywig, notre fournisseur vidéo. Cliquer sur « Charger » donne votre consentement pour toutes les vidéos Blue Billywig de cette page.",
+  "loadVideo": "Charger la vidéo",
+  "loadChannel": "Charger la chaîne vidéo",
+  "loadShorts": "Charger l’expérience Shorts",
+  "labelVideoChannel": "Chaîne vidéo",
+  "labelVideoPlayer": "Lecteur vidéo",
+  "labelShorts": "Shorts",
+  "labelTranscript": "Transcription de la vidéo",
+  "transcript": "Transcription",
+  "transcriptLang": "Transcription ({0})",
+  "subtitles": "Sous-titres",
+  "chapters": "Chapitres",
+  "videoChapters": "Chapitres de la vidéo",
+  "playVideo": "Lire la vidéo",
+  "playTitle": "Lire : {0}",
+  "watchChannel": "Regarder notre chaîne vidéo"
+}

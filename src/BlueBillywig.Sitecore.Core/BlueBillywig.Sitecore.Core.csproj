@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <!-- net48 is what ships to Sitecore. net8.0 exists only so the tests run without Windows. -->
+  <PropertyGroup>
+    <TargetFrameworks>net48;net8.0</TargetFrameworks>
+    <RootNamespace>BlueBillywig.Sitecore.Core</RootNamespace>
+    <AssemblyName>BlueBillywig.Sitecore.Core</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Localization/Visitor/*.json" LogicalName="BlueBillywig.Visitor.%(Filename).json" />
+    <InternalsVisibleTo Include="BlueBillywig.Sitecore.Core.Tests" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(TargetFramework)' == 'net48'">
+    <Reference Include="System.Net.Http" />
+    <!-- Sitecore ships its own Newtonsoft.Json and redirects older references to it (10.0 to 10.2 have 11.x or 12.x, later versions 13.x).
+         Compile against the oldest, never ship a copy. -->
+    <PackageReference Include="Newtonsoft.Json" Version="11.0.2" ExcludeAssets="runtime" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" PrivateAssets="all" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(TargetFramework)' == 'net8.0'">
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+  </ItemGroup>
+</Project>

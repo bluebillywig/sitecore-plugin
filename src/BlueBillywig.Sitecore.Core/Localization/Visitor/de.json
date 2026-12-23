@@ -1,0 +1,18 @@
+{
+  "consentMessage": "Das Ansehen dieses Videos überträgt Daten an Blue Billywig, unseren Videoanbieter. Das Klicken auf „Laden“ erteilt die Zustimmung für alle Blue-Billywig-Videos auf dieser Seite.",
+  "loadVideo": "Video laden",
+  "loadChannel": "Videokanal laden",
+  "loadShorts": "Shorts-Erlebnis laden",
+  "labelVideoChannel": "Videokanal",
+  "labelVideoPlayer": "Videoplayer",
+  "labelShorts": "Shorts",
+  "labelTranscript": "Video-Transkript",
+  "transcript": "Transkript",
+  "transcriptLang": "Transkript ({0})",
+  "subtitles": "Untertitel",
+  "chapters": "Kapitel",
+  "videoChapters": "Videokapitel",
+  "playVideo": "Video abspielen",
+  "playTitle": "Abspielen: {0}",
+  "watchChannel": "Unseren Videokanal ansehen"
+}

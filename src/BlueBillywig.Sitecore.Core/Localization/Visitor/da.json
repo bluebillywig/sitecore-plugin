@@ -1,0 +1,18 @@
+{
+  "consentMessage": "Afspilning af videoen sender data til Blue Billywig, vores videoleverandør. Et klik på Indlæs giver samtykke til alle Blue Billywig-videoer på siden.",
+  "loadVideo": "Indlæs video",
+  "loadChannel": "Indlæs videokanal",
+  "loadShorts": "Indlæs Shorts-oplevelse",
+  "labelVideoChannel": "Videokanal",
+  "labelVideoPlayer": "Videoafspiller",
+  "labelShorts": "Shorts",
+  "labelTranscript": "Videotransskription",
+  "transcript": "Transskription",
+  "transcriptLang": "Transskription ({0})",
+  "subtitles": "Undertekster",
+  "chapters": "Kapitler",
+  "videoChapters": "Videokapitler",
+  "playVideo": "Afspil video",
+  "playTitle": "Afspil: {0}",
+  "watchChannel": "Se vores videokanal"
+}

@@ -1,0 +1,19 @@
+.bb-picker { font-family: Arial, sans-serif; font-size: 13px; color: #222; }
+.bb-picker__bar { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+.bb-picker__bar input { flex: 1; min-width: 200px; }
+.bb-picker input[type=search], .bb-picker input[type=text], .bb-picker select { height: 34px; padding: 0 8px; border: 1px solid #bbb; border-radius: 3px; box-sizing: border-box; background: #fff; }
+.bb-picker__status { min-height: 18px; margin: 0 0 8px; }
+.bb-picker__status--error { color: #b00020; }
+.bb-picker__list { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; }
+.bb-picker__item { display: block; padding: 0; border: 2px solid #ddd; border-radius: 4px; background: #fff; text-align: left; cursor: pointer; font: inherit; overflow: hidden; }
+.bb-picker__item:hover { border-color: #8ab; }
+.bb-picker__item:focus-visible { outline: 3px solid #649bd2; }
+.bb-picker__item[aria-pressed=true] { border-color: #2694c0; background: #eaf5fa; }
+.bb-picker__image { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #223; }
+.bb-picker__name { display: block; padding: 8px 8px 2px; font-weight: bold; overflow-wrap: anywhere; }
+.bb-picker__meta { display: block; padding: 0 8px 8px; color: #555; }
+.bb-picker__pager { display: flex; align-items: center; gap: 10px; margin: 12px 0; }
+.bb-picker__pager button { height: 32px; padding: 0 14px; border: 1px solid #bbb; border-radius: 3px; background: #f4f4f4; cursor: pointer; }
+.bb-picker__pager button:disabled { opacity: .5; cursor: default; }
+.bb-picker__options { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; padding: 12px; border: 1px solid #ddd; background: #fafafa; }
+.bb-picker__options label { display: inline-flex; align-items: center; gap: 6px; }

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<!-- Sitecore finds this by its place: the default controlSources scan "/sitecore modules" for XML controls. -->
+<control xmlns:def="Definition" xmlns="http://schemas.sitecore.net/Visual-Studio-Intellisense">
+  <BlueBillywig.VideoPicker>
+    <Stylesheet Src="/sitecore%20modules/Shell/BlueBillywig/picker.css"></Stylesheet>
+    <Script Src="/sitecore%20modules/Shell/BlueBillywig/picker.js"></Script>
+    <FormDialog Icon="Office/32x32/movie_clapper_open.png" Header="Choose a Blue Billywig video"
+      Text="Search your publication, choose a video and set how it plays." OKButton="Insert">
+      <CodeBeside Type="BlueBillywig.Sitecore.Dialogs.VideoPicker, BlueBillywig.Sitecore" />
+      <Edit ID="VideoValueBox" Style="display:none" />
+      <Border ID="BlueBillywigPicker" Class="bb-picker" />
+    </FormDialog>
+  </BlueBillywig.VideoPicker>
+</control>

@@ -1,0 +1,20 @@
+---
+ID: "24a8e0d3-4caf-55bf-ac5f-eb026429857a"
+Parent: "c5d9d544-f7f3-540e-b6cc-2764f26acaf1"
+Template: "455a3e98-a627-4b40-8035-e683a0331ac7"
+Path: /sitecore/templates/Blue Billywig/Blue Billywig Video/Video/Video
+SharedFields:
+- ID: "ab162cc0-dc80-4abf-8871-998ee5d7ba32"
+  Hint: Type
+  Value: "Blue Billywig Video"
+- ID: "ba3f86a2-4a1c-4d78-b63d-91c2779c1b5e"
+  Hint: __Sortorder
+  Value: "100"
+Languages:
+- Language: en
+  Versions:
+  - Version: 1
+    Fields:
+    - ID: "25bed78c-4957-4165-998a-ca1b52f67497"
+      Hint: __Created
+      Value: "20261223T130000Z"

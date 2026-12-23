@@ -1,0 +1,12 @@
+@using Sitecore.Mvc
+@model Sitecore.Mvc.Presentation.RenderingModel
+@if (Model.Item != null)
+{
+    <figure class="bb-video-rendering">
+        @Html.Sitecore().Field("Video", Model.Item)
+        @if (Sitecore.Context.PageMode.IsExperienceEditor || !string.IsNullOrEmpty(Model.Item["Caption"]))
+        {
+            <figcaption>@Html.Sitecore().Field("Caption", Model.Item)</figcaption>
+        }
+    </figure>
+}

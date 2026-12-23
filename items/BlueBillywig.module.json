@@ -1,0 +1,11 @@
+{
+  "namespace": "BlueBillywig",
+  "items": {
+    "path": ".",
+    "includes": [
+      { "name": "core/fieldtypes", "database": "core", "path": "/sitecore/system/Field types/Blue Billywig" },
+      { "name": "master/templates", "database": "master", "path": "/sitecore/templates/Blue Billywig" },
+      { "name": "master/renderings", "database": "master", "path": "/sitecore/layout/Renderings/Blue Billywig" }
+    ]
+  }
+}
